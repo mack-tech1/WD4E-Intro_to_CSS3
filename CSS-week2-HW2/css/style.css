@@ -1,0 +1,104 @@
+/* Springtime in Michigan - Homework 2 stylesheet for all three pages */
+
+/* Whole page: readable sans-serif font, slightly larger text */
+body {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 115%;
+  color: #222222;
+}
+
+/* Top of the page: dark spring green */
+header {
+  background-color: #2F5233;
+}
+
+/* Menu bar: darker green, now inline-block and about 80% wide */
+nav {
+  background-color: #1E3522;
+  display: inline-block;
+  width: 80%;
+}
+
+/* Only the dog photo inside the nav: small, nudged down a little */
+nav img {
+  width: 10%;
+  position: relative;
+  top: 20px;
+}
+
+/* Menu list: remove the bullet points */
+nav ul {
+  list-style-type: none;
+}
+
+/* Menu links: white so they are easy to read on the dark green */
+nav a {
+  color: #FFFFFF;
+}
+
+/* Main content: soft cream background */
+main {
+  background-color: #FAF7F0;
+  font-size: 110%;
+}
+
+/* Links in the main content: blue and purple that stand out on cream */
+main a {
+  color: #1A5E8A;
+}
+
+main a:visited {
+  color: #5B2C83;
+}
+
+/* Bottom of the page: matches the menu bar */
+footer {
+  background-color: #1E3522;
+  color: #FFFFFF;
+}
+
+footer a {
+  color: #F6E7A1;
+}
+
+/* Homework 1 menu layout, commented out for Homework 2
+li {
+  display: inline-block;
+  width: 30%;
+}
+*/
+
+/* Page titles: centered, pale yellow on green */
+h1 {
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #F6E7A1;
+}
+
+/* More space between lines of text */
+p {
+  line-height: 1.6;
+}
+
+/* Neighborhood page: photos in a two-column grid, centered */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: center;
+  align-items: center;
+  row-gap: 20px;
+  column-gap: 20px;
+}
+
+/* Only the photos inside the grid stretch to fill their column */
+.grid img {
+  width: 100%;
+}
+
+/* Parks page: photos in rows that wrap, centered */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
